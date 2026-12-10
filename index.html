@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>علي فخري | Ali Fakhry — أنظمة ذكية، شبكات وكهرباء ومساعد AI</title>
+  <meta name="description" content="الموقع الرسمي لعلي فخري - مدير شركة AX Smart - متخصص في الأعمال الكهربائية، الشبكات والميكروتك، أنظمة المراقبة، البرمجة، والمعلومات الإدارية مع مساعد ذكي شامل." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- شريط التنقل العلوي -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <img src="ax-emblem.png" alt="AX Smart Logo" class="logo-img" />
+        <span data-i18n="brand">علي فخري</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="nav_about">من أنا</a>
+        <a href="#services" data-i18n="nav_services">خدماتي</a>
+        <a href="#projects" data-i18n="nav_projects">أعمالي</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معي</a>
+      </nav>
+
+      <div class="controls">
+        <div class="theme-switcher" title="تغيير المظهر / Change Theme">
+          <button class="theme-btn active" data-theme-val="obsidian" aria-label="Dark Obsidian">🌑</button>
+          <button class="theme-btn" data-theme-val="alabaster" aria-label="Light Alabaster">☀️</button>
+          <button class="theme-btn" data-theme-val="royal" aria-label="Royal Emerald & Gold">👑</button>
+          <button class="theme-btn" data-theme-val="cyber" aria-label="Cyber Midnight">💎</button>
+        </div>
+
+        <button class="lang-btn" id="langToggle" aria-label="Switch Language">EN</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي (Hero) -->
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <div class="badge" data-i18n="hero_badge">⚡ هندسة الكهرباء • الشبكات • الأنظمة الذكية</div>
+        <h1 data-i18n="hero_title">أبني بنية تحتية ذكية وموثوقة لمشروعك</h1>
+        <p data-i18n="hero_desc">
+          أنا <strong>علي فخري</strong>، مدير شركة <strong>إي إكس سمارت (AX Smart)</strong> لإدارة الشبكات والأنظمة الأمنية،
+          ومتخصص في تنفيذ وصيانة الأنظمة الكهربائية الاحترافية، تصميم شبكات الإنترنت والربط اللاسلكي، أنظمة المراقبة والأمان، وتطوير أدوات الأتمتة والبرمجة.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" data-i18n="btn_projects">استكشف أعمالي</a>
+          <button type="button" class="btn btn-ai" id="openAiHero" data-i18n="btn_ai_hero">🤖 اسأل المساعد الذكي AI</button>
+          <a href="#contact" class="btn btn-outline" data-i18n="btn_contact">تواصل الآن</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="card-header">
+          <div class="dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">ax_smart_executive.sys</span>
+        </div>
+        <div class="card-body">
+          <div class="profile-showcase">
+            <div class="avatar-ring">
+              <img src="ali-fakhry-portrait.png" alt="علي فخري - Ali Fakhry" class="profile-avatar-img" />
+            </div>
+            <div class="brand-banner">
+              <img src="ax-smart-logo.png" alt="AX Smart - مجموعة إكس" class="brand-banner-img" />
+            </div>
+          </div>
+          <div class="profile-row">
+            <span class="key" data-i18n="card_name_k">الاسم:</span>
+            <span class="val" data-i18n="card_name_v">علي فخري</span>
+          </div>
+          <div class="profile-row">
+            <span class="key" data-i18n="card_pos_k">المنصب:</span>
+            <span class="val" data-i18n="card_pos_v">مدير شركة AX Smart</span>
+          </div>
+          <div class="profile-row">
+            <span class="key" data-i18n="card_role_k">التخصص:</span>
+            <span class="val" data-i18n="card_role_v">كهرباء • شبكات • أنظمة ذكية</span>
+          </div>
+          <div class="profile-row">
+            <span class="key" data-i18n="card_loc_k">المقر:</span>
+            <span class="val" data-i18n="card_loc_v">مصر — قنا (نجع حمادي)</span>
+          </div>
+          <div class="profile-row">
+            <span class="key" data-i18n="card_ai_k">المساعد الذكي:</span>
+            <span class="val" data-i18n="card_ai_v">AI Pro Max — تكنولوجيا • MIS • برمجة</span>
+          </div>
+          <div class="profile-row">
+            <span class="key" data-i18n="card_status_k">الحالة:</span>
+            <span class="val status-online" data-i18n="card_status_v">● متاح للمشاريع والاستشارات</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم نبذة عني -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="about_title">نبذة عني</h2>
+      <p class="section-subtitle reveal" data-i18n="about_sub">الجمع بين الخبرة الميدانية الهندسية والحلول البرمجية الحديثة</p>
+
+      <div class="about-box reveal">
+        <p data-i18n="about_text">
+          أشغل منصب مدير شركة إي إكس سمارت (AX Smart) لإدارة الشبكات والأنظمة الأمنية، وأمتلك خبرة عملية متكاملة في تأسيس وصيانة الأنظمة الكهربائية ولوحات التحكم وخطوط 3 فاز، إلى جانب تصميم وإدارة شبكات الإنترنت والربط اللاسلكي عبر سيرفرات MikroTik وأجهزة Ubiquiti، وتركيب منظومات كاميرات المراقبة IP و Analog، مع تطوير سكريبتات Python وبوتات Telegram لأتمتة المراقبة والإدارة.
+        </p>
+
+        <div class="stats">
+          <div class="stat-item">
+            <h3>+2</h3>
+            <span data-i18n="stat_exp">سنوات خبرة ميدانية وتقنية</span>
+          </div>
+          <div class="stat-item">
+            <h3>+30</h3>
+            <span data-i18n="stat_proj">مشروع ومنظومة منفذة</span>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <span data-i18n="stat_supp">متابعة ودعم فني مستمر</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الخدمات -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="srv_title">خدماتي وتخصصاتي</h2>
+      <p class="section-subtitle reveal" data-i18n="srv_sub">حلول هندسية وتقنية مصممة بأعلى معايير الدقة والأمان</p>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="icon">⚡</div>
+          <h3 data-i18n="srv1_t">الأعمال الكهربائية الصناعية والمنزلية</h3>
+          <p data-i18n="srv1_d">تأسيس وصيانة الشبكات الكهربائية، لوحات التوزيع، التحكم في محركات 3 فاز، وأنظمة المنازل الذكية.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🌐</div>
+          <h3 data-i18n="srv2_t">الشبكات والربط اللاسلكي</h3>
+          <p data-i18n="srv2_d">إعداد وبرمجة سيرفرات MikroTik، عزل الشبكات (VLAN)، وأنظمة البث والربط لمسافات طويلة باحترافية.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">📹</div>
+          <h3 data-i18n="srv3_t">أنظمة المراقبة والأمان</h3>
+          <p data-i18n="srv3_d">تركيب وبرمجة كاميرات Hikvision و Dahua و EZVIZ وربطها بالهواتف ومراكز المراقبة على مدار الساعة.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🤖</div>
+          <h3 data-i18n="srv4_t">الأتمتة والحلول البرمجية</h3>
+          <p data-i18n="srv4_d">تطوير أدوات Python وبوتات Telegram لمراقبة استقرار الشبكات، فحص الأجهزة، وإرسال تنبيهات فورية.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🚨</div>
+          <h3 data-i18n="srv5_t">أنظمة إنذار الحريق</h3>
+          <p data-i18n="srv5_d">تمديد وربط لوحات إنذار الحريق التقليدية والحساسات وفق اشتراطات السلامة المهنية المعتمدة.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🛠️</div>
+          <h3 data-i18n="srv6_t">الصيانة والدعم الفني</h3>
+          <p data-i18n="srv6_d">تشخيص الأعطال الكهربائية والتقنية بدقة عالية وتقديم حلول جذرية تضمن استمرارية التشغيل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الأعمال -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="proj_title">نماذج من أعمالي</h2>
+      <p class="section-subtitle reveal" data-i18n="proj_sub">مشاريع وأنظمة تم تصميمها وتنفيذها على أرض الواقع</p>
+
+      <div class="grid-3">
+        <div class="project-card reveal">
+          <span class="tag" data-i18n="proj1_tag">شبكات</span>
+          <h3 data-i18n="proj1_t">بنية تحتية متكاملة لشبكات MikroTik</h3>
+          <p data-i18n="proj1_d">تصميم وتقسيم شبكات متعددة الفروع مع عزل كامل للخدمات (كاميرات، واي فاي، ربط لاسلكي) وإدارة المشتركين.</p>
+        </div>
+
+        <div class="project-card reveal">
+          <span class="tag" data-i18n="proj2_tag">برمجة وأتمتة</span>
+          <h3 data-i18n="proj2_t">وكيل مراقبة الشبكات الذكي (Network AI)</h3>
+          <p data-i18n="proj2_d">تطوير نظام برمجي بلغة Python لفحص استقرار الأجهزة والراوترات تلقائياً وإرسال تقارير يومية عبر Telegram.</p>
+        </div>
+
+        <div class="project-card reveal">
+          <span class="tag" data-i18n="proj3_tag">كهرباء ومراقبة</span>
+          <h3 data-i18n="proj3_t">منظومات مراقبة ولوحات تحكم</h3>
+          <p data-i18n="proj3_d">تنفيذ منظومات كاميرات IP عالية الدقة ولوحات تحكم كهربائية متكاملة للمنشآت التجارية والسكنية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم التواصل -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-box reveal">
+      <h2 class="section-title" data-i18n="contact_title">تواصل معي</h2>
+      <p class="section-subtitle" data-i18n="contact_sub">هل لديك مشروع أو استفسار تقني؟ يسعدني تواصلك المباشر</p>
+
+      <div class="contact-links">
+        <a href="https://wa.me/201032800450" target="_blank" class="contact-item" data-i18n="btn_wa">📱 واتساب: 01032800450</a>
+        <a href="tel:+201032800450" class="contact-item" data-i18n="btn_call">📞 اتصال: 01032800450</a>
+        <a href="https://www.linkedin.com/in/ali-fakhry-a8454b44a" target="_blank" class="contact-item" data-i18n="btn_linkedin">💼 LinkedIn</a>
+        <a href="https://www.facebook.com/Ali.Fakhri.8112" target="_blank" class="contact-item" data-i18n="btn_facebook">📘 Facebook</a>
+        <a href="https://github.com/Ali-Fakhry" target="_blank" class="contact-item" data-i18n="btn_github">🐙 GitHub</a>
+        <a href="mailto:ali32800450@gmail.com" class="contact-item" data-i18n="btn_gmail">✉️ ali32800450@gmail.com</a>
+        <a href="mailto:ali32800450@outlook.com" class="contact-item" data-i18n="btn_outlook">📧 ali32800450@outlook.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer_copy">© 2026 علي فخري — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       بوت المساعدة الذكي العائم (AI Pro Max Widget)
+       ========================================= -->
+  <div class="ai-widget" id="aiWidget">
+    <div class="ai-window" id="aiWindow" aria-hidden="true">
+      <div class="ai-header">
+        <div class="ai-title-wrap">
+          <img src="ali-fakhry-portrait.png" alt="AI Assistant" class="ai-avatar-img" />
+          <div>
+            <h4 data-i18n="ai_name">مساعد البشمهندس علي فخري AI</h4>
+            <span class="ai-status" data-i18n="ai_online">● ذكاء معرفي شامل — تكنولوجيا • MIS • برمجة</span>
+          </div>
+        </div>
+        <div class="ai-header-actions">
+          <button type="button" class="ai-action-btn" id="aiClear" title="مسح المحادثة / Clear Chat" aria-label="Clear Chat">🗑️</button>
+          <button type="button" class="ai-close" id="aiClose" aria-label="Close AI Chat">✕</button>
+        </div>
+      </div>
+
+      <div class="ai-messages" id="aiMessages"></div>
+
+      <div class="ai-quick-replies" id="aiQuickReplies"></div>
+
+      <form class="ai-input-area" id="aiForm">
+        <input
+          type="text"
+          id="aiInput"
+          autocomplete="off"
+          placeholder="اسأل عن التكنولوجيا، المعلومات الإدارية، البرمجة، الشبكات..."
+          data-i18n-placeholder="ai_placeholder"
+        />
+        <button type="submit" class="ai-send" aria-label="Send">➤</button>
+      </form>
+    </div>
+
+    <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant">
+      <span class="ai-fab-icon">🤖</span>
+      <span class="ai-fab-badge" data-i18n="ai_fab_label">مساعد AI</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
